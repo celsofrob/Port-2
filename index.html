@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Portfólio Pessoal</title>
+
+      <!-- Bootstrap CSS -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+      
+      <!-- Bootstrap Icons -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" /> 
+      
+    <style>
+        body{
+            background-color: yellow;
+        }
+    </style>
+    </head>
+   <body class="bg-light">
+
+    <!-- Aqui vamos inserir o conteúdo do site -->
+     <header class="bg-dark text-white py-4">
+        <div class="container d-flex flex-colum flex-md-row align-items-center justify-content-between">
+            <h1 class="h4 mb-0">Celso Ferreira Roberto</h1>
+            <nav class="mt-2 mt-md-0">
+                <a href="#sobre" class="text-white me-3"><i class="bi bi-person-circle"></i> Sobre</a>
+                <a href="#projetos" class="text-white me-3"><i class="bi bi-code-slash"></i> Projetos</a>
+                <a href="#contato" class="text-white"><i class="bi bi-envelope"></i> Contato</a>
+            </nav>
+        </div>
+     </header>
+
+    <!-- Sobre mim--->
+    <section id="sobre" class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+                <img src="WhatsApp Image 2026-11-20 at 20.26.58.jpeg" alt="Foto de perfil" class="rounded-circle img-fluid" style="max-width: 200px;" />
+
+            </div>
+            <div class="col-md-8 text-dark">
+                <h2>Sobre mim</h2>
+                <p>Olá! Sou estudante de desenvolvimento web e este é meu primeiro portfólio. Gosto de aprender novas tecnologias e construir soluções criativas para a web. Tenho interesse em front-end, usabilidade e acessibilidade digital. Estou constantemente em busca de novos desafios para aplicar e aperfeiçoar minhas habilidades técnicas.</p>
+                <h6>In English</h6>
+                <h2>About me Hello!</h2> 
+                <p>I'm a web development student and this is my first portfolio. I enjoy learning new technologies and building creative solutions for the web. I'm interested in front-end, usability, and digital accessibility. I'm constantly seeking new challenges to apply and hone my technical skills.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Projetos -->
+     <section id="projetos" class="container py-5 bg-white">
+        <h2>Projetos</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Projeto 1</h5>
+                        <p class="card-text ">Descrição breve do projeto.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Projeto 2</h5>
+                        <p class="card-text">Descrição breve do projeto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!-- Contato-->
+      <section id="contato" class="container py-5">
+        <h2>Contato</h2>
+        <form id="form-contato">
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="nome" required />
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="mb-3">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </section>
+      <!-- Footer-->
+       <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-2"><i class="bi-c-circle"></i> 2026 - Celso Roberto</p>
+        <div>
+            <a href="https://github.com/celsofrob" class="text-white me-3"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/celso-ferreira-roberto-61238941b/" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:celsofrob@gmail.com" class="text-white"><i class="bi bi-envelope"></i></a>
+        </div>
+       </footer>
+       <!-- Botão Voltar ao Topo-->
+        <button id='btn-topo' class="btn btn-primary position-fixed bottom-0 end-0 m-4" style="display: none;">
+        <i class="bi bi-arrow-up-short"></i>
+        </button>
+        <!-- Script-->
+         
+        <!-- SCRIPT -->
+<script src="script.js"></script>
+
+    </body>
+</html>
+
